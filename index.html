@@ -1,18 +1,118 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>My Portfolio</title>
+  <title>Zaid Haj-Ibrahim | Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #0f172a;
+      color: white;
+    }
+
+    header {
+      text-align: center;
+      padding: 80px 20px;
+      background: linear-gradient(135deg, #0f172a, #1e293b);
+    }
+
+    h1 {
+      font-size: 48px;
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      color: #38bdf8;
+    }
+
+    section {
+      padding: 60px 10%;
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background-color: #1e293b;
+      padding: 20px;
+      border-radius: 12px;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 10px 25px rgba(56,189,248,0.4);
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      background-color: #111827;
+      color: #94a3b8;
+    }
+
+    a {
+      color: #38bdf8;
+      text-decoration: none;
+    }
+
+  </style>
 </head>
+
 <body>
-    <h1>Hello: this is Zaid</h1>
-    <p>Welcome to my portfolio website!</p>
 
-    <h2>My Projects</h2>
-    <ul>
-        <li>Project 1 - Description</li>
-        <li>Project 2 - Description</li>
-    </ul>
+<header>
+  <h1>Zaid Haj-Ibrahim</h1>
+  <p>Computer Systems & Cybersecurity Engineer</p>
+</header>
 
-    <p>Contact: zaid3019@hotmail.com</p>
+<section>
+  <h2>About Me</h2>
+  <p>
+    Passionate about cybersecurity, AI, distributed systems, and quantum computing.
+    Currently pursuing a Master's in Computer Systems and Networks at Chalmers.
+  </p>
+</section>
+
+<section>
+  <h2>Featured Projects</h2>
+  <div class="projects">
+
+    <div class="card">
+      <h3>Quantum Computer Simulator</h3>
+      <p>Python-based simulator with GUI for quantum circuits and gates.</p>
+    </div>
+
+    <div class="card">
+      <h3>Cybersecurity in Decentralized ML</h3>
+      <p>Security threats, detection & defense in federated battery AI systems.</p>
+    </div>
+
+    <div class="card">
+      <h3>Collaborative Perception in VANETs</h3>
+      <p>Simulated intelligent transportation systems using ns3 & SUMO.</p>
+    </div>
+
+    <div class="card">
+      <h3>Bee Pollen Detection (AI)</h3>
+      <p>Machine learning model for pollen detection in images & video.</p>
+    </div>
+
+  </div>
+</section>
+
+<section>
+  <h2>Technical Skills</h2>
+  <p>Python • C • MATLAB • Java • Golang • Erlang • Assembly • VHDL</p>
+</section>
+
+<footer>
+  <p>Contact: zaid3019@hotmail.com</p>
+</footer>
+
 </body>
 </html>
